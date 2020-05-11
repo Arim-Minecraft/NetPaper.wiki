@@ -16,7 +16,7 @@ If you set the global logging level to OFF, you won't receive any log messages. 
 
 ## Enabling debug logging
 
-Spigot's `debug` option in the config.yml does not actually have an effect. For full debug logging, you need to use a log4j2.xml file and change the logging level.
+Spigot's `debug` option in the spigot.yml does not actually have an effect. For full debug logging, you need to use a log4j2.xml file and change the logging level.
 
 ### Default log4j2.xml
 
